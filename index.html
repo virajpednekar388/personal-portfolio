@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>My Portfolio</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="viraj1.jpg"
+                    alt="Professional headshot of a software developer with a confident smile and modern background">
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Viraj Pednekar</h1>
+                <p class="hero-subtitle">Instrumentation Engineer & Frontend Developer</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! I’m Viraj, a passionate Instrumentation Engineer with a strong interest in automation and
+                        industrial control. I specialize in SCADA development, PLC integration, and connecting hardware
+                        with modern web-based interfaces</p>
+                    <p>I believe in creating engineering solutions that are robust, efficient, and user-focused. My goal
+                        is to design systems that not only perform reliably but also provide seamless interaction
+                        between humans and machines.</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Viraj Sandip Pednekar</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">virajpednekar388@email.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Maharashtra,India</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Availability:</span>
+                            <span class="info-value">Available for Working in Process Industry</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>HTML/CSS</h3>
+                    <p>Creating semantic, accessible, and responsive web pages</p>
+                </div>
+                <div class="skill-item">
+                    <h3>JavaScript</h3>
+                    <p>Building interactive and dynamic user experiences</p>
+                </div>
+                <div class="skill-item">
+                    <h3>PLC Programming</h3>
+                    <p>Basic of ABB, Allen Bradley,PLCs for automation.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>SCADA & HMI Development</h3>
+                    <p>Designing intuitive and reliable operator interfaces and dashboards</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Industrial Protocols (Modbus, Profibus, OPC, TCP/IP)</h3>
+                    <p>Connecting and integrating systems for real-time data exchange</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>Process Control & Instrumentation</h3>
+                    <p>Calibrating, configuring, and maintaining sensors, transmitters, and analyzers.</p>
+                </div>
+
+                <div class="skill-item">
+                    <h3>Python & Flask</h3>
+                    <p>Backend automation, data handling, and integration with industrial systems.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="FRONT IMAGE.jpg" alt="Smart Campus">
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Campus</h3>
+                        <p>Builded the smart campus that has multiple features like temperature control, Door Access and
+                            camera security for College.</p>
+                        <div class="project-tech">
+                            <span>Access Control Door System (Using Arduino) </span>
+                            <span>ESP32-CAM SECURITY CAMERA</span>
+                            <span>ELEVATOR SYSTEM (DC MOTOR)</span>
+                            <span>HVAC SYSTEM (ARDUINO)</span>
+                        </div>
+                        <a href="https://github.com/virajpednekar388/smart-campus.git" class="project-link">View
+                            Project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="scada image.jpg" alt="Web based SCADA">
+                    </div>
+                    <div class="project-content">
+                        <h3>Web based SCADA</h3>
+                        <p>Real-time parameter monitoring like temperature, presssure, level and flow.This scada can
+                            Read &
+                            Write the value from the PLC (Allen Bradley Micro logix-1400 PLC).integration with
+                            PLC(ABB-PLC Controller).It is web based scada and it can used in multiple industry those who
+                            are using ABB Micro logix-1400 controller PLC.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>API(flask)</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Python</span>
+                        </div>
+                        <a href="https://github.com/virajpednekar388/Web-based-frontend-scada-system-.git"
+                            class="project-link">View Project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="bridge.jpg" alt="Automatic River Level Indicator For Bridge">
+                    </div>
+                    <div class="project-content">
+                        <h3>Automatic River Level Indicator For Bridge</h3>
+                        <p>This project include automated height- adjusting
+                            bridge to assist prevent this, which can help keep the
+                            bridge safe even in the event of flooding or severe rain.This bridge has a moisture sensor,
+                            servo motor, Arduino,
+                            and other parts that help it change height in response to
+                            water level.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>servo motor</span>
+                            <span>Jumper Wire</span>
+                            <span>BreadBoard</span>
+                        </div>
+                        <a href="#" class="project-link">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>virajpednekar388@email.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+91 7744008253</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Maharashtra,India</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 viraj pednekar. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/viraj-pednekar-18176a238/" class="social-link"><i
+                            class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/virajpednekar388" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/viraj_pednekar_21/" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        (function () {
+            emailjs.init("bJoNw2kk_LYnuMbQY"); // 👈 your actual public key
+        })();
+    </script>
+
+
+</body>
+
+</html>
